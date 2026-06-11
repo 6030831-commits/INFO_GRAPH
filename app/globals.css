@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --color-base: #16181a;
+  --color-panel: #1f2225;
+  --color-panel-2: #25282c;
+  --color-line: #34393f;
+  --color-line-soft: #2a2e33;
+  --color-ink: #e9e7e2;
+  --color-mute: #8b9197;
+  --color-steel: #5b6c7a;
+  --color-warn: #e0b341;
+
+  --color-accent-orange: #f97316;
+  --color-accent-yellow: #e0b341;
+  --color-accent-green: #3e9b57;
+  --color-accent-blue: #3f7ae0;
+  --color-accent-red: #c8453c;
+
+  --background: var(--color-base);
+  --foreground: var(--color-ink);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-base: var(--color-base);
+  --color-panel: var(--color-panel);
+  --color-panel-2: var(--color-panel-2);
+  --color-line: var(--color-line);
+  --color-line-soft: var(--color-line-soft);
+  --color-ink: var(--color-ink);
+  --color-mute: var(--color-mute);
+  --color-steel: var(--color-steel);
+  --color-warn: var(--color-warn);
+  --font-display: var(--font-oswald);
+  --font-mono: var(--font-ibm-plex-mono);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), Inter, sans-serif;
+  background-image:
+    linear-gradient(var(--color-line-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-line-soft) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+::placeholder {
+  color: var(--color-steel);
+}
